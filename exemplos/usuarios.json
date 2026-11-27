@@ -1,0 +1,9 @@
+{
+  "nome": "Usuária de exemplo",
+  "email": "exemplo@example.com",
+  "telefone": "16999990001",
+  "senha": "Senha@123",
+  "cargo": "vendedora",
+  "comissao": 5,
+  "isAtivo": true
+}

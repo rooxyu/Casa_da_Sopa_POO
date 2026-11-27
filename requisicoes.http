@@ -1,0 +1,183 @@
+# Executar com a extensão REST Client do VS Code ou adaptar para Postman.
+# Para repetir POST de dados únicos, exclua o registro anterior.
+@baseUrl = http://localhost:8080
+
+### Usuario: criar
+POST {{baseUrl}}/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Usuária de exemplo",
+  "email": "exemplo@example.com",
+  "telefone": "16999990001",
+  "senha": "Senha@123",
+  "cargo": "vendedora",
+  "comissao": 5,
+  "isAtivo": true
+}
+
+### Usuario: listar
+GET {{baseUrl}}/usuarios
+
+### Usuario: consultar
+GET {{baseUrl}}/usuarios/1
+
+### Usuario: atualizar (ajuste o ID se necessário)
+PUT {{baseUrl}}/usuarios/1
+Content-Type: application/json
+
+{
+  "nome": "Usuária de exemplo",
+  "email": "exemplo@example.com",
+  "telefone": "16999990001",
+  "senha": "Senha@123",
+  "cargo": "vendedora",
+  "comissao": 5,
+  "isAtivo": true
+}
+
+### Usuario: excluir
+DELETE {{baseUrl}}/usuarios/1
+
+### Cliente: criar
+POST {{baseUrl}}/clientes
+Content-Type: application/json
+
+{
+  "nome": "Cliente de exemplo",
+  "telefone": "16999990002",
+  "isAtivo": true,
+  "idUsuario": 9999
+}
+
+### Cliente: listar
+GET {{baseUrl}}/clientes
+
+### Cliente: consultar
+GET {{baseUrl}}/clientes/1
+
+### Cliente: atualizar (ajuste o ID se necessário)
+PUT {{baseUrl}}/clientes/1
+Content-Type: application/json
+
+{
+  "nome": "Cliente de exemplo",
+  "telefone": "16999990002",
+  "isAtivo": true,
+  "idUsuario": 9999
+}
+
+### Cliente: excluir
+DELETE {{baseUrl}}/clientes/1
+
+### Endereco: criar
+POST {{baseUrl}}/enderecos
+Content-Type: application/json
+
+{
+  "cidade": "Restinga",
+  "bairro": "Centro",
+  "nomeLogradouro": "Principal",
+  "tipoLogradouro": "Rua",
+  "cep": "14430000",
+  "isAtivo": true
+}
+
+### Endereco: listar
+GET {{baseUrl}}/enderecos
+
+### Endereco: consultar
+GET {{baseUrl}}/enderecos/1
+
+### Endereco: atualizar (ajuste o ID se necessário)
+PUT {{baseUrl}}/enderecos/1
+Content-Type: application/json
+
+{
+  "cidade": "Restinga",
+  "bairro": "Centro",
+  "nomeLogradouro": "Principal",
+  "tipoLogradouro": "Rua",
+  "cep": "14430000",
+  "isAtivo": true
+}
+
+### Endereco: excluir
+DELETE {{baseUrl}}/enderecos/1
+
+### Produto: criar
+POST {{baseUrl}}/produtos
+Content-Type: application/json
+
+{
+  "nome": "Saco de lixo 100 L",
+  "descricao": "Pacote de sacos de lixo",
+  "precoUnitario": 25.5,
+  "estoqueAtual": 10,
+  "estoqueMinimo": 2,
+  "isAtivo": true
+}
+
+### Produto: listar
+GET {{baseUrl}}/produtos
+
+### Produto: consultar
+GET {{baseUrl}}/produtos/1
+
+### Produto: atualizar (ajuste o ID se necessário)
+PUT {{baseUrl}}/produtos/1
+Content-Type: application/json
+
+{
+  "nome": "Saco de lixo 100 L",
+  "descricao": "Pacote de sacos de lixo",
+  "precoUnitario": 25.5,
+  "estoqueAtual": 10,
+  "estoqueMinimo": 2,
+  "isAtivo": true
+}
+
+### Produto: excluir
+DELETE {{baseUrl}}/produtos/1
+
+### Venda: criar
+POST {{baseUrl}}/vendas
+Content-Type: application/json
+
+{
+  "dataVenda": "2026-11-18T10:00:00",
+  "valorTotal": 51,
+  "formaPagamento": "pix",
+  "status": "em_aberto",
+  "observacao": "Exemplo",
+  "idCliente": 9999,
+  "idUsuario": 9999,
+  "idEndereco": 9999,
+  "dataPagamento": null
+}
+
+### Venda: listar
+GET {{baseUrl}}/vendas
+
+### Venda: consultar
+GET {{baseUrl}}/vendas/1
+
+### Venda: atualizar (ajuste o ID se necessário)
+PUT {{baseUrl}}/vendas/1
+Content-Type: application/json
+
+{
+  "dataVenda": "2026-11-18T10:00:00",
+  "valorTotal": 51,
+  "formaPagamento": "pix",
+  "status": "em_aberto",
+  "observacao": "Exemplo",
+  "idCliente": 9999,
+  "idUsuario": 9999,
+  "idEndereco": 9999,
+  "dataPagamento": null
+}
+
+### Venda: excluir
+DELETE {{baseUrl}}/vendas/1
+

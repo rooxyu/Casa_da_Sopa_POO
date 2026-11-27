@@ -1,0 +1,8 @@
+{
+  "nome": "Saco de lixo 100 L",
+  "descricao": "Pacote de sacos de lixo",
+  "precoUnitario": 25.5,
+  "estoqueAtual": 10,
+  "estoqueMinimo": 2,
+  "isAtivo": true
+}

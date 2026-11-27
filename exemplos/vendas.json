@@ -1,0 +1,11 @@
+{
+  "dataVenda": "2026-11-18T10:00:00",
+  "valorTotal": 51,
+  "formaPagamento": "pix",
+  "status": "em_aberto",
+  "observacao": "Exemplo",
+  "idCliente": 9999,
+  "idUsuario": 9999,
+  "idEndereco": 9999,
+  "dataPagamento": null
+}
